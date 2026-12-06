@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.5.28)  6 NOV 2026 10:00
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.5.28)  4 DEC 2026 20:52
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -787,37 +787,37 @@ Package hyperref Info: Option `colorlinks' set `true' on input line 39.
 (./PracticeFinal.aux)
 \openout1 = `PracticeFinal.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 28.
-LaTeX Font Info:    ... okay on input line 28.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 28.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 29.
 
  (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 28.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 29.
 
 
 (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Trying to load font information for U+stmry on input line 2
-8.
+9.
 
 (c:/texlive/2026/texmf-dist/tex/latex/stmaryrd/Ustmry.fd)
 (c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
@@ -842,7 +842,7 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring ON on input line 28.
+Package hyperref Info: Link coloring ON on input line 29.
 
 (./PracticeFinal.out) (./PracticeFinal.out)
 \@outlinefile=\write6
@@ -884,17 +884,34 @@ Package hyperref Info: Link coloring ON on input line 28.
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 32--33
+Underfull \hbox (badness 10000) in paragraph at lines 33--34
 
  []
 
-[1{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
+[1{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] [2] [3]
 
 Package amsmath Warning: Foreign command \atopwithdelims;
 (amsmath)                \frac or \genfrac should be used instead
-(amsmath)                 on input line 57.
+(amsmath)                 on input line 84.
 
-[2] (./PracticeFinal.aux)
+[4] [5]
+Underfull \hbox (badness 10000) in paragraph at lines 103--104
+
+ []
+
+[6] [7] [8]
+<./Asymptote_Figs/Planar1.pdf, id=70, 170.03123pt x 170.7168pt>
+File: ./Asymptote_Figs/Planar1.pdf Graphic file (type pdf)
+<use ./Asymptote_Figs/Planar1.pdf>
+Package pdftex.def Info: ./Asymptote_Figs/Planar1.pdf  used on input line 144.
+(pdftex.def)             Requested size: 127.21939pt x 127.7377pt.
+<./Asymptote_Figs/Planar2.pdf, id=71, 170.7168pt x 165.66493pt>
+File: ./Asymptote_Figs/Planar2.pdf Graphic file (type pdf)
+<use ./Asymptote_Figs/Planar2.pdf>
+Package pdftex.def Info: ./Asymptote_Figs/Planar2.pdf  used on input line 151.
+(pdftex.def)             Requested size: 127.21939pt x 123.45717pt.
+ [9 <./Asymptote_Figs/Planar1.pdf> <./Asymptote_Figs/Planar2.pdf>]
+(./PracticeFinal.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-05-15>
@@ -903,25 +920,25 @@ Package rerunfilecheck Info: File `PracticeFinal.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 26626 strings out of 467340
- 521735 string characters out of 5419566
- 919473 words of memory out of 5000000
- 55092 multiletter control sequences out of 15000+600000
+ 26678 strings out of 467340
+ 522595 string characters out of 5419566
+ 921502 words of memory out of 5000000
+ 55114 multiletter control sequences out of 15000+600000
  634194 words of font info for 67 fonts, out of 8000000 for 9000
  1302 hyphenation exceptions out of 8191
- 107i,6n,110p,602b,464s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 107i,7n,110p,602b,598s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><c:/tex
 live/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/texlive/2026
 /texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-di
 st/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/texlive/2026/texmf-dist/fonts/t
 ype1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/publi
 c/amsfonts/cm/cmr7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/
-cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.
-pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb>
-Output written on PracticeFinal.pdf (2 pages, 94746 bytes).
+cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10
+.pfb>
+Output written on PracticeFinal.pdf (9 pages, 105048 bytes).
 PDF statistics:
- 65 PDF objects out of 1000 (max. 8388607)
- 42 compressed objects within 1 object stream
- 3 named destinations out of 1000 (max. 500000)
- 13 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 129 PDF objects out of 1000 (max. 8388607)
+ 97 compressed objects within 1 object stream
+ 33 named destinations out of 1000 (max. 500000)
+ 23 words of extra memory for PDF output out of 10000 (max. 10000000)
 

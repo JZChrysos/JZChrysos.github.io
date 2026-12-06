@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.5.28)  20 OCT 2026 11:53
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.5.28)  3 DEC 2026 10:06
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -739,8 +739,50 @@ Package: pgfopts 2014/07/10 v2.1a LaTeX package options with pgfkeys
 \pgfopts@list@add@a@toks=\toks48
 \pgfopts@list@add@b@toks=\toks49
 ))
-\c@count=\count345
-Package hyperref Info: Option `colorlinks' set `true' on input line 38.
+(c:/texlive/2026/texmf-dist/tex/latex/svg/svg.sty
+Package: svg 2020/11/26 v2.02k (include SVG pictures)
+
+(c:/texlive/2026/texmf-dist/tex/latex/koma-script/scrbase.sty
+Package: scrbase 2026/02/02 v3.49.2 KOMA-Script package (KOMA-Script-independen
+t basics and keyval usage)
+
+(c:/texlive/2026/texmf-dist/tex/latex/koma-script/scrlfile.sty
+Package: scrlfile 2026/02/02 v3.49.2 KOMA-Script package (file load hooks)
+
+(c:/texlive/2026/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
+Package: scrlfile-hook 2026/02/02 v3.49.2 KOMA-Script package (using LaTeX hook
+s)
+
+(c:/texlive/2026/texmf-dist/tex/latex/koma-script/scrlogo.sty
+Package: scrlogo 2026/02/02 v3.49.2 KOMA-Script package (logo)
+)))
+Applying: [2021/05/01] Usage of raw or classic option list on input line 254.
+Already applied: [0000/00/00] Usage of raw or classic option list on input line
+ 370.
+)
+(c:/texlive/2026/texmf-dist/tex/latex/trimspaces/trimspaces.sty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+)
+(c:/texlive/2026/texmf-dist/tex/latex/tools/shellesc.sty
+Package: shellesc 2023/07/08 v1.0d unified shell escape interface for LaTeX
+Package shellesc Info: Restricted shell escape enabled on input line 77.
+)
+\c@svg@param@lastpage=\count345
+\svg@box=\box73
+\c@svg@param@currpage=\count346
+)
+(c:/texlive/2026/texmf-dist/tex/latex/transparent/transparent.sty
+Package: transparent 2025-06-23 v1.6 Transparency with color stacks
+
+(c:/texlive/2026/texmf-dist/tex/latex/transparent/transparent-nometadata.sty
+Package: transparent-nometadata 2025-06-23 v1.6 Transparency via pdfTeX's color
+ stack (HO)
+
+(c:/texlive/2026/texmf-dist/tex/latex/auxhook/auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)))
+\c@count=\count347
+Package hyperref Info: Option `colorlinks' set `true' on input line 39.
 ) (./Hall.aux)
 \openout1 = `Hall.aux'.
 
@@ -778,16 +820,16 @@ LaTeX Font Info:    Trying to load font information for U+stmry on input line 8
 (c:/texlive/2026/texmf-dist/tex/latex/stmaryrd/Ustmry.fd)
 (c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count346
+\scratchcounter=\count348
 \scratchdimen=\dimen312
-\scratchbox=\box73
-\nofMPsegments=\count347
-\nofMParguments=\count348
+\scratchbox=\box74
+\nofMPsegments=\count349
+\nofMParguments=\count350
 \everyMPshowfont=\toks50
-\MPscratchCnt=\count349
+\MPscratchCnt=\count351
 \MPscratchDim=\dimen313
-\MPnumerator=\count350
-\makeMPintoPDFobject=\count351
+\MPnumerator=\count352
+\makeMPintoPDFobject=\count353
 \everyMPtoPDFconversion=\toks51
 ) (c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
@@ -852,46 +894,7 @@ Package pdftex.def Info: ./Asymptote_Figs/Bipartite2.pdf  used on input line 20
 .
 (pdftex.def)             Requested size: 170.71652pt x 51.01363pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 23--24
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 25--26
-
- []
-
-<./Asymptote_Figs/Bipartite3.pdf, id=9, 142.26349pt x 42.50781pt>
-File: ./Asymptote_Figs/Bipartite3.pdf Graphic file (type pdf)
-<use ./Asymptote_Figs/Bipartite3.pdf>
-Package pdftex.def Info: ./Asymptote_Figs/Bipartite3.pdf  used on input line 30
-.
-(pdftex.def)             Requested size: 170.71652pt x 51.01363pt.
-<./Asymptote_Figs/Bipartite4.pdf, id=10, 142.26349pt x 43.30379pt>
-File: ./Asymptote_Figs/Bipartite4.pdf Graphic file (type pdf)
-<use ./Asymptote_Figs/Bipartite4.pdf>
-Package pdftex.def Info: ./Asymptote_Figs/Bipartite4.pdf  used on input line 36
-.
-(pdftex.def)             Requested size: 170.71652pt x 51.96889pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 39--40
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 41--42
-
- []
-
-
 Underfull \hbox (badness 10000) in paragraph at lines 43--44
-
- []
-
-[1{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./Asymptote_F
-igs/Bipartite.pdf> <./Asymptote_Figs/Bipartite2.pdf> <./Asymptote_Figs/Bipartit
-e3.pdf> <./Asymptote_Figs/Bipartite4.pdf>]
-Underfull \hbox (badness 10000) in paragraph at lines 64--65
 
  []
 
@@ -905,7 +908,13 @@ Underfull \hbox (badness 10000) in paragraph at lines 68--69
 
  []
 
-[2] (./Hall.aux)
+
+Underfull \hbox (badness 10000) in paragraph at lines 70--71
+
+ []
+
+[1{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./Asymptote_F
+igs/Bipartite.pdf> <./Asymptote_Figs/Bipartite2.pdf>] (./Hall.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-05-15>
@@ -914,13 +923,13 @@ Package rerunfilecheck Info: File `Hall.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 25726 strings out of 467340
- 501926 string characters out of 5419566
- 881493 words of memory out of 5000000
- 54227 multiletter control sequences out of 15000+600000
+ 26647 strings out of 467340
+ 522210 string characters out of 5419566
+ 933458 words of memory out of 5000000
+ 55114 multiletter control sequences out of 15000+600000
  634194 words of font info for 67 fonts, out of 8000000 for 9000
  1302 hyphenation exceptions out of 8191
- 107i,7n,110p,640b,460s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 107i,7n,110p,640b,463s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><c:/tex
 live/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/texlive/2026
 /texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-di
@@ -930,10 +939,10 @@ ype1/public/amsfonts/cm/cmr7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public
 m/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.
 pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
 
-Output written on Hall.pdf (2 pages, 115829 bytes).
+Output written on Hall.pdf (1 page, 106761 bytes).
 PDF statistics:
- 95 PDF objects out of 1000 (max. 8388607)
- 62 compressed objects within 1 object stream
- 3 named destinations out of 1000 (max. 500000)
- 33 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 81 PDF objects out of 1000 (max. 8388607)
+ 53 compressed objects within 1 object stream
+ 2 named destinations out of 1000 (max. 500000)
+ 23 words of extra memory for PDF output out of 10000 (max. 10000000)
 

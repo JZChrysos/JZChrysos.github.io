@@ -1,0 +1,272 @@
+\documentclass{amsart}
+
+\input{../preamble_general.tex}
+
+\usepackage{nicematrix}
+%\author{Jalen Chrysos}
+\title{Practice Final (with Solutions)}
+
+% topics:
+% induction
+% counting 
+% induced subgraphs
+% graph isomorphism, "triangle free"
+% graph score and Havel-Hakimi
+% K_n, K_{m,n} and C_n
+% connected components
+% graph distance
+% 2-connected graphs, ear decomposition
+
+% leaf lemma
+% Cayley's formula
+% contracting edge of a tree
+% Matrix Tree Theorem
+
+% K_5 and K_{3,3} are non-planar
+% V - E + F = 2 for planar graphs
+% 
+
+
+\begin{document}
+	
+	\maketitle 
+	
+	\textit{In all questions, please justify your answers as appropriate. Any legitimate solution will be accepted, unless the question specifically calls for a certain method. You can use the results of previous questions even if you did not answer them!}\\
+	
+	\noindent \textbf{Question 1}: In each part, draw (or name) a graph with the desired property, or explain briefly why it cannot exist.
+	
+	\begin{enumerate}[(a)]
+		\item A graph with score $(1,1,2,2,3)$.\\
+		
+		Impossible because the sum of the degrees is odd, when it would be $2E$ if such a graph existed. Or you could use the Havel-Hakimi Algorithm. \vspace{140pt}
+		
+		\item A graph with a subgraph isomorphic to $K_4$ but no \textit{induced} subgraph isomorphic to $K_4$. \\
+		
+		Impossible. Suppose vertices $a,b,c,d$ in the graph correspond to the $K_4$ subgraph. Then the unique subgraph induced by $a,b,c,d$ is also $K_4$, because the induced subgraph must include all edges between $a,b,c,d$ that were in the original graph, which in this case is all possible edges.\vspace{120pt}
+		
+		\item A connected graph with an induced subgraph that is disconnected.\\
+		
+		Possible: take a $C_4$ and consider the induced subgraph containing two opposite points of this cycle, which has no edges.
+		
+		\newpage
+		
+		\item A tree whose chromatic number is 3.\\
+		
+		Impossible: Every tree is 2-colorable. We showed this on a quiz. You can induct on the number of vertices; remove a leaf and take a 2-coloring of the remaining tree, then add back the leaf and color it opposite of its single neighbor.\vspace{120pt}
+		
+		\item A graph on $6$ vertices with exactly $5$ spanning trees.\\
+		
+		Possible: Take a $C_5$ and attach a leaf. \vspace{150pt}
+		
+		\item A graph on $6$ vertices with exactly $125$ spanning trees.\\
+		
+		Possible: Take a $K_5$ and attach a leaf. \vspace{150pt}
+		
+		\item A plane graph with a face whose boundary is not a Jordan curve.\\
+		
+		Possible: Take a cycle and attach a leaf. The boundary of one of the two faces is the cycle, and the other includes the same edge twice and is thus not a Jordan curve.
+		
+		\newpage 
+		
+		\item A plane graph that has no subgraph isomorphic to $K_4$ but has chromatic number 4.\\
+		
+		Possible: Consider a pentagonal pyramid, i.e. a pentagon with an additional vertex connected to every vertex of the pentagon. \vspace{150pt}
+		
+		\item A plane graph that is isomorphic to its dual.\\
+		
+		Possible: A tetrahedron. \vspace{160pt}
+		
+		\item A planar graph whose vertices all have degree at least 6.\\
+		
+		Impossible: If every vertex has degree at least 6 then $E = 1/2 \sum_v \deg(v) \geq 3V$, yet $E \leq 3V - 6$, a contradiction.
+	\end{enumerate}
+	
+	\newpage 
+	
+	%	\noindent \textbf{Question 2}: Let $G$ be a plane graph, and let $\FF$ be the set of faces of $G$. For a face $f\in \FF$, let $\deg(f)$ denote the number of edges in its boundary. As usual, let $V,E,F$ denote the number of vertices, edges, and faces of $G$.\\
+	%	
+	%	\begin{enumerate}[(a)]
+		%		\item Show that $\sum_{f\in \FF} \deg(f) = 2E$. \vspace{120pt}\\
+		%		
+		%		\item Show that $E \leq 3V - 6$. \vspace{120pt}\\
+		%		
+		%		\item Use (b) to show that $K_5$ is not planar.\vspace{100pt}\\
+		%		
+		%		\item Show that if $G$ is bipartite (meaning it has no cycles of odd length) then $E\leq 2V - 4$. \vspace{120pt}\\
+		%		
+		%		\item Use (d) to show that $K_{3,3}$ is not planar.\\ 
+		%		
+		%	\end{enumerate}
+	%	
+	%	\newpage 
+	
+	\noindent \textbf{Question 2}: Show, using induction, that 
+	$$
+	{2n \choose n} \geq \frac{4^n}{2n}
+	$$
+	for all $n\geq 1$.\\
+	
+	Take $n=1$ as the base case, which is easy to check. Now assume the inductive hypothesis for $n$, and we will show it for $n+1$:\\
+	
+	\begin{align*}
+	{2(n+1) \choose n+1} &= \frac{(2n+2)(2n+1)(2n)\cdots (n+2)}{(n+1)(n)\cdots (1)}\\
+	&= \frac{(2n+2)(2n+1)}{(n+1)^2} {2n \choose n} \\
+	&= \frac{2(2n+1)}{(n+1)} {2n \choose n} \\
+	&\geq  \frac{2(2n+1)}{(n+1)} \cdot \frac{4^n}{2n}\\
+	&\geq \frac{2 \cdot 4^n}{n+1}\\
+	&= \frac{4^{n+1}}{2(n+1)}.
+	\end{align*}
+	
+	\newpage 
+	
+	\noindent \textbf{Question 3}: 
+	
+	\begin{enumerate}[(a)]
+		\item Find the number of subgraphs of $K_{5,5}$ isomorphic to $C_5$. \\
+		
+		$K_{5,5}$ has no odd cycles, so the answer is 0. \vspace{150pt}
+		
+		\item Find the number of subgraphs of $K_{5,5}$ isomorphic to $K_{3,3}$.\\
+		
+		There is exactly one such subgraph for any choice of 3 vertices in each of the two parts of $K_{5,5}$, so there are ${5\choose 3}^2 = 100$ subgraphs isomorphic to $K_{3,3}$. \vspace{150pt}
+		
+		\item Find the number of subgraphs of $K_{5,5}$ isomorphic to $C_6$. \\
+		
+		After choosing the six points which will be part of the cycle, of which we see from part (b) that there are 100 ways, we additionally choose the order of the cycle. Assume that the three vertices from one part appear in a fixed order $v_1,v_2,v_3$. Then there are six ways to arrange the other three vertices $w_1,w_2,w_3$: we first choose which one goes between $v_1$ and $v_2$ (3 options), then choose which one goes between $v_2$ and $v_3$ (2 options) and the last one is forced. So the answer is $100\cdot 6 = 600$ subgraphs.
+		
+		
+	\end{enumerate}
+	
+	\newpage 
+	
+%	\noindent \textbf{Question 4}: On a graph $G$, for any pair of vertices $x,y\in G$, let $\d(x,y)$ be the distance between $x$ and $y$, i.e. the length of the shortest path between them.																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																						
+%	
+%	\begin{enumerate}[(a)]
+%		\item Show that if $G$ is a tree, then for any three points $a,b,c\in G$, show that if $\d(a,b),\d(b,c)\leq \d(a,c)$, then
+%		$$
+%		\d(a,b) + \d(b,c) = \d(a,c).
+%		$$
+%		
+%		The paths $a\to b$, $b\to c$, and $c\to a$ are each unique, because $G$ is a tree. If 
+%		\vspace{250pt}
+%		
+%		\item Is the converse true? That is, if $\d(a,b)+\d(b,c)=\d(a,c)$ whenever $\d(a,b),\d(b,c)\leq \d(a,c)$, is it true that $G$ must be a tree?\\
+%		
+%		Surprisingly, no! The graph $C_4$ is a counterexample.
+%	\end{enumerate}
+
+	\noindent \textbf{Question 4}: Let $G$ be a 2-connected graph with an ear decomposition such that every ear is a path of length at least 2 (that is, with at least 2 edges).\\
+	
+	\begin{enumerate}[(a)]
+		\item Show that $G$ is 3-colorable.\\
+		
+		The initial cycle is 3-colorable. Now we color each ear in turn. If the ear's two endpoints are colored differently, $a$ and $b$, then we color the ear $a,c,a,c,\dots,b$, where $c$ is the third color. If the ear's endpoints are both colored $a$, then we color the ear $a,b,c,b,c,\dots,a$. Thus after each ear is added, the graph can still be 3-colored, so the whole graph is 3-colorable.
+		
+		\vspace{150pt}
+		
+		\item Give an example of a 2-connected graph $G$ with an ear decomposition containing \textit{exactly one} ear of length one, such that $G$ is not 3-colorable.\\
+		
+		The simplest example is $K_4$. Start with a triangle $a,b,c$, then attach a 2-ear $b,d,c$, finally attach a 1-ear $a,d$.
+	\end{enumerate}
+	
+	
+	\newpage 
+	
+	\noindent \textbf{Question 5}: Let $G$ be a simple connected graph. For each of the following graph scores $s$, show one of the following:
+	\begin{enumerate}
+		\item If $G$ has score $s$ then it is non-planar.
+		\item If $G$ has score $s$ then it is planar.
+		\item If $G$ has score $s$, it may be either planar or non-planar.
+	\end{enumerate} \vspace{0.5cm}
+	
+	\begin{enumerate}[(a)]
+		\item $(1,1,1,2,2,2,2,3)$.\\
+		
+		This score implies planar, because $E = \frac12 (1+1+1+2+2+2+2+3)=7 = V - 1$, so $G$ must be a tree, and all trees are planar. \vspace{150pt}
+		
+		\item $(3,4,4,5,5,5)$.\\
+		
+		This score implies non-planar, because $E = \frac12 (3+4+4+5+5+5) = 13$, while $3V - 6 = 12$. But planar graphs must have $E \leq 3V - 12$. \vspace{150pt}
+		
+		\item $(3,3,3,3,3,3)$. \\
+		
+		In this case, both are possible. One possibility is $K_{3,3}$, which is non-planar, as we know. But another graph with this score is a triangular prism, which is planar.
+		
+	\end{enumerate}
+	
+	\newpage 
+	
+	\noindent \textbf{Question 6}: Let $t(G)$ be the number of spanning trees of $G$. Using the Matrix Tree Theorem, show that if a graph $G$ is expressed as the union of two subgraphs $A$ and $B$ which share exactly one vertex $v$ (that is, $v$ is a \textit{cut vertex} of $G$) then
+	$$
+	t(G) = t(A)\cdot t(B).
+	$$
+	
+	The laplacian matrix of $G$ has the form
+
+	\[ \LL(G) =
+	\begin{pNiceArray}{cc|c|cc}
+		\Block{2-2}<\Large>{M_A} && \ast &  \Block{2-2}<\Large>{\mathbf{0}} \\
+		 && \ast &\\
+		\hline 
+		 \ast & \ast & \ast & \ast & \ast \\
+		\hline 
+		\Block{2-2}<\Large>{\mathbf{0}} && \ast & \Block{2-2}<\Large>{M_B}\\
+		&& \ast 
+	\end{pNiceArray}
+	\]
+	
+	where the row and column of $\ast$ correspond to the vertex $v$. We know the 0's are there because $A$ and $B$ do not connect at all except for $v$. Now, the Laplacian matrices of $A$ and $B$ are
+	\[
+	\LL(A) = 
+	\begin{pNiceArray}{cc|c}
+		\Block{2-2}<\Large>{M_A} && \ast \\
+		&& \ast \\
+		\hline 
+		\ast & \ast & \ast 
+	\end{pNiceArray}, \;\;\; 
+	\LL(B) = \begin{pNiceArray}{c|cc}
+		 \ast & \ast & \ast \\
+		\hline 
+		 \ast & \Block{2-2}<\Large>{M_B} \\
+		 \ast & 
+	\end{pNiceArray}
+	\]
+	
+	so removing the row and column corresponding to $v$ in each, we use MTT to find that the number of spanning trees is
+	$$
+	t(A) = \det(M_A), \;\; t(B) = \det(M_B).
+	$$
+	And similarly,
+	\[
+	t(G) = \det \begin{pNiceArray}{cc|cc}
+		\Block{2-2}<\Large>{M_A} &&  \Block{2-2}<\Large>{\mathbf{0}} \\
+		&&&\\
+		\hline 
+		\Block{2-2}<\Large>{\mathbf{0}} && \Block{2-2}<\Large>{M_B}\\
+		&&&	\end{pNiceArray} = \det(M_A)\cdot \det(M_B) = t(A)\cdot t(B)
+	\]
+	as claimed.
+\newpage 
+	
+	\noindent \textbf{Question 7}: 
+	
+	\begin{enumerate}[(a)]
+		\item \textit{Using the 4-color theorem}, show that the pictured graph is non-planar: 
+		\begin{figure}[h]
+			\includegraphics[width=0.3\textwidth]{./Asymptote_Figs/Planar1.pdf}
+		\end{figure}
+		
+		The graph pictured is not 4-colorable: if the vertices on one ``spoke'' are colored $a,b$, the next must be $c,d$, and the next must be $a,b$, then $c,d$, and finally $a,b$, but now these neighbor the first two vertices colored, so there is no 4-coloring. But the 4-color theorem implies that a non-4-colorable graph cannot be planar.
+		
+		\vspace{100pt}
+		\item \textit{Using the 4-color theorem}, show that the pictured graph has chromatic number 3.
+		
+		\begin{figure}[h]
+			\includegraphics[width=0.3\textwidth]{./Asymptote_Figs/Planar2.pdf}
+		\end{figure}
+		
+		One can attach an additional vertex $v$ in the outer face, and connect it to every vertex of the graph, forming another planar graph. This graph is 4-colorable by the 4-color theorem, and moreover $v$ must have a different color than every other vertex because it neighbors all the others. Thus, the original graph is 3-colorable.
+	\end{enumerate}
+	
+	
+\end{document}

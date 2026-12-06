@@ -19,26 +19,26 @@
 	\begin{figure}[h]
 		\includegraphics[width=6cm]{./Asymptote_Figs/Bipartite2.pdf}
 	\end{figure}
-	
-	\noindent \underline{\textbf{Question}}: Given a bipartite graph $G$, how can we determine whether $G$ has a perfect matching?\\
-	
-	Hall's theorem answers this. Before stating the theorem, let's look at an example: \\
-	
-	\noindent \textbf{Example 1}: Does the following bipartite graph admit a perfect matching?
-		
-	\begin{figure}[h]
-		\includegraphics[width=6cm]{./Asymptote_Figs/Bipartite3.pdf}
-	\end{figure}
-	
-	\textbf{Solution}: No. Observe the following induced subgraph:
-		
-	\begin{figure}[h]
-		\includegraphics[width=6cm]{./Asymptote_Figs/Bipartite4.pdf}
-	\end{figure}
-	
-	The three vertices in the upper part of the induced subgraph can only be matched to the two vertices in the lower part, but this means that multiple edges will include the same vertex in the lower part, by Pigeonhole principle. Thus, there can be no perfect matching.\\
-	
-	From this example, we make the observation that if any subset $A\subseteq V_1$ or $A\subseteq V_2$ has $|N(A)|<|A|$ (where $N(A)$ is the set of neighbors of vertices in $A$), then there can be no perfect matching. Hall's theorem tells us that the converse is also true:\\
+%	
+%	\noindent \underline{\textbf{Question}}: Given a bipartite graph $G$, how can we determine whether $G$ has a perfect matching?\\
+%	
+%	Hall's theorem answers this. Before stating the theorem, let's look at an example: \\
+%	
+%	\noindent \textbf{Example 1}: Does the following bipartite graph admit a perfect matching?
+%		
+%	\begin{figure}[h]
+%		\includegraphics[width=6cm]{./Asymptote_Figs/Bipartite3.pdf}
+%	\end{figure}
+%	
+%	\textbf{Solution}: No. Observe the following induced subgraph:
+%		
+%	\begin{figure}[h]
+%		\includegraphics[width=6cm]{./Asymptote_Figs/Bipartite4.pdf}
+%	\end{figure}
+%	
+%	The three vertices in the upper part of the induced subgraph can only be matched to the two vertices in the lower part, but this means that multiple edges will include the same vertex in the lower part, by Pigeonhole principle. Thus, there can be no perfect matching.\\
+%	
+%	From this example, we make the observation that if any subset $A\subseteq V_1$ or $A\subseteq V_2$ has $|N(A)|<|A|$ (where $N(A)$ is the set of neighbors of vertices in $A$), then there can be no perfect matching. Hall's theorem tells us that the converse is also true:\\
 	
 	\noindent \textbf{Theorem (Hall)}: A bipartite graph $G$ has a perfect matching iff for all $A\subseteq V_1$ and $A\subseteq V_2$, $|N(A)|\geq |A|$.\\
 	
@@ -57,11 +57,13 @@
 %		
 %	\end{proof}\\
 	
-	\newpage
+%	\newpage
 	
 	\bigskip
 	
-	\noindent \textbf{Problem 1}: Show that if $G$ is bipartite and all of its vertices have the same, nonzero degree, then $G$ has a perfect matching.\\
+%	\noindent \textbf{Problem 1}: Show that if $G$ is bipartite and all of its vertices have the same, nonzero degree, then $G$ has a perfect matching.\\
+
+	\noindent \textbf{Problem 1}: Rooks are placed on half of the squares of a chessboard in such a way that every row and column is exactly half occupied by rooks. Show that among these, there are 8 rooks which do not attack each other.\\
 	
 	\noindent \textbf{Problem 2}: Suppose that a standard deck of 52 cards is dealt into 13 piles of 4 cards each. Show that we can remove one card from each pile such that all the removed cards have different rank. Can we do the same with the remaining three-card piles?\\
 	

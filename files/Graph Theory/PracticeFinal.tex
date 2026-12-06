@@ -19,6 +19,7 @@
 % leaf lemma
 % Cayley's formula
 % contracting edge of a tree
+% Matrix Tree Theorem
 
 % K_5 and K_{3,3} are non-planar
 % V - E + F = 2 for planar graphs
@@ -31,7 +32,33 @@
 	
 	\textit{In all questions, please justify your answers as appropriate. Any legitimate solution will be accepted, unless the question specifically calls for a certain method. You can use the results of previous questions even if you did not answer them!}\\
 	
-	\noindent \textbf{Question 1}: 
+	\noindent \textbf{Question 1}: In each part, draw (or name) a graph with the desired property, or explain briefly why it cannot exist.
+	
+	\begin{enumerate}[(a)]
+		\item A graph with score $(1,1,2,2,3)$. \vspace{160pt}
+		
+		\item A graph with a subgraph isomorphic to $K_4$ but no \textit{induced} subgraph isomorphic to $K_4$. \vspace{160pt}
+		
+		\item A connected graph with an induced subgraph that is disconnected.
+		
+		\newpage
+		
+		\item A tree whose chromatic number is 3.\vspace{160pt}
+		
+		\item A graph on $6$ vertices with exactly $5$ spanning trees. \vspace{160pt}
+		
+		\item A graph on $6$ vertices with exactly $125$ spanning trees.\vspace{160pt}
+		
+		\item A plane graph with a face whose boundary is not a Jordan curve.
+		
+		\newpage 
+		
+		\item A plane graph that has no subgraph isomorphic to $K_4$ but has chromatic number 4. \vspace{180pt}
+		
+		\item A plane graph that is isomorphic to its dual. \vspace{180pt}
+		
+		\item A planar graph whose vertices all have degree at least 6.
+	\end{enumerate}
 	
 	\newpage 
 	
@@ -52,10 +79,87 @@
 	%	
 	%	\newpage 
 	
-	\noindent \textbf{Question}: Show, using induction, that 
+	\noindent \textbf{Question 2}: Show, using induction, that 
 	$$
-	{2n \choose n} \geq \frac{2^{2n-1}}{n}
+	{2n \choose n} \geq \frac{4^n}{2n}
 	$$
 	for all $n\geq 1$.
 	
+	\newpage 
+	
+	\noindent \textbf{Question 3}: 
+	
+	\begin{enumerate}[(a)]
+		\item Find the number of subgraphs of $K_{5,5}$ isomorphic to $C_5$. \vspace{180pt}
+		
+		\item Find the number of subgraphs of $K_{5,5}$ isomorphic to $K_{3,3}$.\vspace{180pt}
+		
+		\item Find the number of subgraphs of $K_{5,5}$ isomorphic to $C_6$. 
+		
+	\end{enumerate}
+	
+	\newpage 
+	
+	\noindent \textbf{Question 4}: Let $G$ be a 2-connected graph with an ear decomposition such that every ear is a path of length at least 2 (that is, with at least 2 edges).\\
+	
+	\begin{enumerate}[(a)]
+		\item Show that $G$ is 3-colorable. \vspace{240pt}
+		
+		\item Give an example of a 2-connected graph $G$ with an ear decomposition containing \textit{exactly one} ear of length one, such that $G$ is not 3-colorable.
+	\end{enumerate}
+	
+	
+	\newpage 
+	
+	\noindent \textbf{Question 5}: Let $G$ be a simple connected graph. For each of the following graph scores $s$, show one of the following:
+	\begin{enumerate}
+		\item If $G$ has score $s$ then it is non-planar.
+		\item If $G$ has score $s$ then it is planar.
+		\item If $G$ has score $s$, it may be either planar or non-planar.
+	\end{enumerate} \vspace{0.5cm}
+	
+	\begin{enumerate}[(a)]
+		\item $(1,1,1,2,2,2,2,3)$. \vspace{180pt}
+		
+		\item $(3,4,4,5,5,5)$. \vspace{180pt}
+		
+		\item $(3,3,3,3,3,3)$ \vspace{180pt}
+	
+	\end{enumerate}
+	
+	\newpage 
+	
+	\noindent \textbf{Question 6}: Let $t(G)$ be the number of spanning trees of $G$. Using the Matrix Tree Theorem, show that if a graph $G$ is expressed as the union of two subgraphs $A$ and $B$ which share exactly one vertex $v$ (that is, $v$ is a \textit{cut vertex} of $G$) then
+	$$
+	t(G) = t(A)\cdot t(B).
+	$$
+	
+	\newpage 
+	
+	\noindent \textbf{Question 7}: 
+	
+	\begin{enumerate}[(a)]
+		\item \textit{Using the 4-color theorem}, show that the pictured graph is non-planar: 
+		\begin{figure}[h]
+			\includegraphics[width=0.3\textwidth]{./Asymptote_Figs/Planar1.pdf}
+		\end{figure}
+		
+		\vspace{130pt}
+		\item \textit{Using the 4-color theorem}, show that the pictured graph has chromatic number 3.
+		
+		\begin{figure}[h]
+			\includegraphics[width=0.3\textwidth]{./Asymptote_Figs/Planar2.pdf}
+		\end{figure}
+	\end{enumerate}
+	
+%	\newpage 
+%	
+%	\noindent \textbf{Question 8}: Let $G$ be a random graph on $n$ vertices.\\
+%	
+%	\begin{enumerate}[(a)]
+%		\item Let $A,B,C$ be three sets partitioning the vertices of $G$, and let $|A|=a$, $|B|=b$, and $|C|=c$. Find the probability that $A,B,C$ are all independent sets (i.e. no two vertices in $A$ share an edge, and likewise for $B$ and $C$).\vspace{250pt}
+%		
+%		\item Find an upper bound on the probability that $G$ is $3$-colorable, and use this to show that as $n\to\infty$, $G$ is almost certainly not 3-colorable. You may use the fact that $abc \leq n^3/27$. 
+%	\end{enumerate}
+%	
 \end{document}
