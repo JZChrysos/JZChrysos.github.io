@@ -59,29 +59,39 @@
 	
 	%	\newpage
 	
-	\bigskip
 	
 		\noindent \textbf{Problem 1}: Show that if $G$ (not necessarily simple) is bipartite and all of its vertices have the same nonzero degree, then $G$ has a perfect matching.\\
 		
 		\textbf{Solution}: Suppose $G$ is $k$-regular, and let $A$ be a subset of one part of $G$. By $k$-regularity, there are exactly $k|A|$ edges incident to the vertices in $A$, and thus there are at least $k|A|$ edges incident to the vertices in $N(A)$. But at the same time, by $k$-regularity, there are exactly $k|N(A)|$ edges incident to $N(A)$. So we have $k|N(A)|\geq k|A|$, and thus $|N(A)|\geq |A|$. So by Hall's theorem, there must be a perfect matching. \\
 		
-		\noindent \textbf{Problem 2}: Is it true that if $G$ is bipartite with two equal parts and for some $k\geq 1$, $\deg(v)\geq k$ for all vertices $v\in G$, then $G$ contains a perfect matching?\\
+		\noindent \textbf{Problem 2}: Let $G$ be bipartite with two equal parts of size $n$. Suppose that for some $k\geq 1$, $\deg(v)\geq k$ for all vertices $v\in G$.
+		\begin{enumerate}[(a)]
+			\item If $k=1$, must $G$ contain a perfect matching?
+			\item If $k\geq n/2$, must $G$ contain a perfect matching?
+			\item Determine exactly which values of $k$ would imply that $G$ has a perfect matching.\\
+		\end{enumerate} 
 		
-		\textbf{Solution}: No. $G = K_{m,n} \cup K_{n,m}$ has this property for $m\neq n$, yet it contains no perfect matching.\\
+		\textbf{Solution}:\\
+		
+		(a): No. Consider a graph $G$ in which one vertex in the top part, $v_1$, neighbors all of the bottom part, and one vertex in the bottom part, $w_1$, neighbors all of the top part. This $G$ satisfies $\deg(v)\geq 1$, yet there is no perfect matching.\\
+		
+		(b): In this case, yes. For any subset $A$ of the top part of $G$, $|N(A)|\geq n/2$. So if $|A|\leq n/2$, $A$ cannot witness the failure of Hall's condition. And if $|A|>n/2$, then $|N(A)|=n$, because the neighbor set of any vertex in the bottom part has size at least $n/2$, and thus must intersect $A$. So Hall's condition holds for all $A$, and thus there is a perfect matching.\\
+		
+		(c): For any $k<n/2$, I claim that this condition is not sufficient to guarantee a perfect matching. $G = K_{k,n-k}\cup K_{n-k,k}$ is a counterexample; it is $k$-regular but has no perfect matching.\\
+		
+		\noindent \textbf{Problem 3}: Two sheets of square paper are each subdivided into $n$ regions of area 1, and laid on top of one another. Show that there is a way to stick $n$ needles through the two papers such that every region in both papers is pierced by exactly one needle. \\
+		
+		\textbf{Solution}: Define bipartite graph $G$ by taking the top vertices $x_1,\dots,x_m$ to correspond to regions in the top sheet and the bottom vertices $y_1,\dots,y_m$ to correspond to regions in the bottom sheet. Add an edge between vertex $x_i$ and $y_j$ iff the corresponding regions overlap. Then a perfect matching of this graph is exactly equal to a set of pairs of regions through whom needles can be stuck, so we need to find a perfect matching. Let $A$ be a subset of the regions in the top sheet. The total area of the regions in $A$ is $|A|$ because each has area 1, and similarly the total area of $N(A)$ is $|N(A)|$. The union of the regions of $N(A)$ must entirely cover $A$, and hence must have area at least $|A|$, so $|N(A)|\geq |A|$, and by Hall's theorem this guarantees that a perfect matching exists.\\
 
-	\noindent \textbf{Problem 3}: Suppose that a standard deck of 52 cards is dealt into 13 piles of 4 cards each. Show that we can remove one card from each pile such that all the removed cards have different rank. Can we do the same with the remaining three-card piles?\\
+	\noindent \textbf{Problem 4}: Suppose that a standard deck of 52 cards is dealt into 13 piles of 4 cards each. Show that we can remove one card from each pile such that all the removed cards have different rank. Can we do the same with the remaining three-card piles?\\
 	
 	\textbf{Solution}: Consider the bipartite graph $G$ with two parts of 13 vertices each, with one set of vertices corresponding to \textit{ranks}, and one corresponding to \textit{piles}. Place an edge between the vertices $x$ from the top row and $y$ from the bottom row for each card of rank $x$ in pile $y$ (so there may be multiple edges between $x$ and $y$ if there are multiple cards of the same rank in the same pile). This graph is 4-regular, since every pile has 4 cards and there are 4 cards of every rank. Thus, by problem 1, this graph has a perfect matching, i.e. a set of cards that includes exactly one from each pile and exactly one of each rank, as desired. And moreover, after removing one matching, the remaining graph is 3-regular, so we can do this again, and continue until we have partitioned the cards into four disjoint matchings.\\
-	
-	\noindent \textbf{Problem 4}: Two sheets of square paper are each subdivided into $n$ regions of area 1, and laid on top of one another. Show that there is a way to stick $n$ needles through the two papers such that every region in both papers is pierced by exactly one needle. \\
-	
-	\textbf{Solution}: Define bipartite graph $G$ by taking the top vertices $x_1,\dots,x_m$ to correspond to regions in the top sheet and the bottom vertices $y_1,\dots,y_m$ to correspond to regions in the bottom sheet. Add an edge between vertex $x_i$ and $y_j$ iff the corresponding regions overlap. Then a perfect matching of this graph is exactly equal to a set of pairs of regions through whom needles can be stuck, so we need to find a perfect matching. Let $A$ be a subset of the regions in the top sheet. The total area of the regions in $A$ is $|A|$ because each has area 1, and similarly the total area of $N(A)$ is $|N(A)|$. The union of the regions of $N(A)$ must entirely cover $A$, and hence must have area at least $|A|$, so $|N(A)|\geq |A|$, and by Hall's theorem this guarantees that a perfect matching exists.\\
 	
 	\noindent \textbf{Problem 5}: Rooks are placed on half of the squares of an $8\times 8$ chessboard in such a way that every row and column is exactly half occupied by rooks. Show that among these, there are 8 rooks which do not attack each other.\\
 	
 	\textbf{Solution}: Define a bipartite graph $G$ in the following way: let the vertices in each part be labeled $r_1,\dots,r_8$ and $c_1,\dots,c_8$ respectively, and place an edge between vertices $c_i,c_j$ iff the square in the $i$th row and $j$th column contains a rook. Selecting 8 rooks which do not attack each other is equivalent to selecting a perfect matching in this graph. And the fact that each row and column has 4 rooks means that this graph is $4$-regular, hence it has a perfect matching by Problem 1.\\ 
 	
-	\noindent \textbf{Problem 6} ($\star$): In a certain puzzle, an $n\times n$ grid is filled with the numbers $1,\dots,n^2$ in some order, and you are asked to put the numbers in order. To do this, you can use two types of moves: you can permute the elements within each row without moving any element out of its row, or you can permute the elements within the columns without moving any element out of its column. In the worst case, how many moves will it take you to solve this puzzle?
+	\noindent \textbf{Problem 6} ($\star$): In a certain puzzle, an $n\times n$ grid is filled with the numbers $1,\dots,n^2$ in some order, and you are asked to put the numbers in order. The grid begins in ``row mode,'' which means that each number can move freely within its row but cannot move to a different row. When a button is pressed, the puzzle toggles between row mode and column mode. What is the least $m$ such that the puzzle can always be solved while pressing the button at most $m$ times?
 	
 	$$
 	\begin{bmatrix}
@@ -100,9 +110,9 @@
 	$$
 	
 	\vspace{0.3cm}
-	\textbf{Solution}: Surprisingly, the answer is 3.\\
+	\textbf{Solution}: Surprisingly, the answer is 2.\\
 	
 	Let the numbers which belong in row $i$ be labeled $R_i$. If one can put every number in the correct row using a column move, then using a row move will solve the puzzle. And it is possible to put every number in the correct row using a column move iff the numbers in $R_i$ are each in a different column, for each $i$ (equivalently, each column contains exactly one element from $R_i$, for each $i$). So to show that 3 moves suffice, we need to show that from any starting position, with one row move, we can arrange the numbers so that every column contains exactly one element from each $R_i$.\\
 	
-	This is almost exactly the result of problem 3: we can construct a bipartite graph $G$ with parts $x_1,\dots,x_n$ and $y_1,\dots,y_n$, such that $x_i$ and $y_j$ share an edge for each number of $R_i$ that is currently in row $j$. The graph is $n$-regular, so it has a perfect matching by Hall's theorem, and in fact (as in problem 3) it can be partitioned into $n$ disjoint perfect matchings, which exactly correspond the columns we want to form.
+	This is almost exactly the result of problem 4: we can construct a bipartite graph $G$ with parts $x_1,\dots,x_n$ and $y_1,\dots,y_n$, such that $x_i$ and $y_j$ share an edge for each number of $R_i$ that is currently in row $j$. The graph is $n$-regular, so it has a perfect matching by Hall's theorem, and in fact (as in problem 4) it can be partitioned into $n$ disjoint perfect matchings, which exactly correspond the columns we want to form.
 \end{document}

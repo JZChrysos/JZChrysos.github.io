@@ -11,13 +11,13 @@
 	Recall that a graph $G$ is \textit{bipartite} if it can be divided into two sets of vertices $V_1,V_2$ such that for every edge of $G$, one vertex is in $V_1$ and the other is in $V_2$. 
 	
 	\begin{figure}[h]
-		\includegraphics[width=6cm]{./Asymptote_Figs/Bipartite.pdf}
+		\includegraphics[width=5cm]{./Asymptote_Figs/Bipartite.pdf}
 	\end{figure}
 	
 	\noindent A \textit{perfect matching} of $G$ is a collection of edges in $G$ that includes every vertex exactly once.
 	
 	\begin{figure}[h]
-		\includegraphics[width=6cm]{./Asymptote_Figs/Bipartite2.pdf}
+		\includegraphics[width=5cm]{./Asymptote_Figs/Bipartite2.pdf}
 	\end{figure}
 	%	
 	%	\noindent \underline{\textbf{Question}}: Given a bipartite graph $G$, how can we determine whether $G$ has a perfect matching?\\
@@ -59,21 +59,24 @@
 	
 	%	\newpage
 	
-	\bigskip
-	
 	\noindent \textbf{Problem 1}: Show that if $G$ (not necessarily simple) is bipartite and all of its vertices have the same nonzero degree, then $G$ has a perfect matching.\\
 	
-	\noindent \textbf{Problem 2}: Is it true that if $G$ is bipartite with two equal parts and for some $k\geq 1$, $\deg(v)\geq k$ for all vertices $v\in G$, then $G$ contains a perfect matching?\\
+	\noindent \textbf{Problem 2}: Let $G$ be bipartite with two equal parts of size $n$. Suppose that for some $k\geq 1$, $\deg(v)\geq k$ for all vertices $v\in G$.
+	\begin{enumerate}[(a)]
+		\item If $k=1$, must $G$ contain a perfect matching?
+		\item If $k\geq n/2$, must $G$ contain a perfect matching?
+		\item Determine exactly which values of $k$ would imply that $G$ has a perfect matching.\\
+	\end{enumerate} 
 	
-	\noindent \textbf{Problem 3}: Suppose that a standard deck of 52 cards is dealt into 13 piles of 4 cards each. Show that we can remove one card from each pile such that all the removed cards have different rank. Can we do the same with the remaining three-card piles?\\
+	\noindent \textbf{Problem 3}: Two sheets of square paper are each subdivided into $n$ regions of area 1, and laid on top of one another. Show that there is a way to stick $n$ needles through the two papers such that every region in both papers is pierced by exactly one needle. \\
 	
-	\noindent \textbf{Problem 4}: Two sheets of square paper are each subdivided into $n$ regions of area 1, and laid on top of one another. Show that there is a way to stick $n$ needles through the two papers such that every region in both papers is pierced by exactly one needle. \\
+	\noindent \textbf{Problem 4}: Suppose that a standard deck of 52 cards is dealt into 13 piles of 4 cards each. Show that we can remove one card from each pile such that all the removed cards have different rank. Can we do the same with the remaining three-card piles?\\
 	
 	
 	\noindent \textbf{Problem 5}: Rooks are placed on half of the squares of an $8\times 8$ chessboard in such a way that every row and column is exactly half occupied by rooks. Show that among these, there are 8 rooks which do not attack each other.\\
 	
 	
-	\noindent \textbf{Problem 6} ($\star$): In a certain puzzle, an $n\times n$ grid is filled with the numbers $1,\dots,n^2$ in some order, and you are asked to put the numbers in order. To do this, you can use two types of moves: you can permute the elements within each row without moving any element out of its row, or you can permute the elements within the columns without moving any element out of its column. In the worst case, how many moves will it take you to solve this puzzle?
+	\noindent \textbf{Problem 6} ($\star$): In a certain puzzle, an $n\times n$ grid is filled with the numbers $1,\dots,n^2$ in some order, and you are asked to put the numbers in order. The grid begins in ``row mode,'' which means that each number can move freely within its row but cannot move to a different row. When a button is pressed, the puzzle toggles between row mode and column mode. What is the least $m$ such that the puzzle can always be solved while pressing the button at most $m$ times?
 	
 	$$
 	\begin{bmatrix}

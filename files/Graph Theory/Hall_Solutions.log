@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.5.28)  7 DEC 2026 14:48
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.5.28)  8 DEC 2026 10:31
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -899,27 +899,17 @@ Underfull \hbox (badness 10000) in paragraph at lines 43--44
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 64--65
+Underfull \hbox (badness 10000) in paragraph at lines 63--64
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 66--67
+Underfull \hbox (badness 10000) in paragraph at lines 65--66
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 68--69
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 70--71
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 72--73
+Underfull \hbox (badness 10000) in paragraph at lines 71--72
 
  []
 
@@ -933,8 +923,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 76--77
 
  []
 
-[1{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./Asymptote_F
-igs/Bipartite.pdf> <./Asymptote_Figs/Bipartite2.pdf>]
+
 Underfull \hbox (badness 10000) in paragraph at lines 78--79
 
  []
@@ -949,17 +938,43 @@ Underfull \hbox (badness 10000) in paragraph at lines 82--83
 
  []
 
+[1{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./Asymptote_F
+igs/Bipartite.pdf> <./Asymptote_Figs/Bipartite2.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 84--85
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--104
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 86--87
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 105--106
+Underfull \hbox (badness 10000) in paragraph at lines 88--89
 
  []
 
-[2] (./Hall_Solutions.aux)
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--91
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 92--93
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 113--114
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 115--116
+
+ []
+
+[2] [3] (./Hall_Solutions.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-05-15>
@@ -968,10 +983,10 @@ Package rerunfilecheck Info: File `Hall_Solutions.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 26648 strings out of 467340
- 522456 string characters out of 5419566
- 933572 words of memory out of 5000000
- 55114 multiletter control sequences out of 15000+600000
+ 26654 strings out of 467340
+ 522542 string characters out of 5419566
+ 935572 words of memory out of 5000000
+ 55116 multiletter control sequences out of 15000+600000
  634194 words of font info for 67 fonts, out of 8000000 for 9000
  1302 hyphenation exceptions out of 8191
  107i,7n,110p,906b,464s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -982,12 +997,13 @@ st/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/texlive/2026/texmf-dist/fonts/t
 ype1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/publi
 c/amsfonts/cm/cmr7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/
 cm/cmr8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.p
-fb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb><c:/te
-xlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on Hall_Solutions.pdf (2 pages, 130618 bytes).
+fb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb><c:/tex
+live/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb><c:/texlive/2026
+/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
+Output written on Hall_Solutions.pdf (3 pages, 143563 bytes).
 PDF statistics:
- 90 PDF objects out of 1000 (max. 8388607)
- 59 compressed objects within 1 object stream
- 3 named destinations out of 1000 (max. 500000)
+ 104 PDF objects out of 1000 (max. 8388607)
+ 70 compressed objects within 1 object stream
+ 7 named destinations out of 1000 (max. 500000)
  23 words of extra memory for PDF output out of 10000 (max. 10000000)
 
