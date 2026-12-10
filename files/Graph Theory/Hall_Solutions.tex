@@ -1,0 +1,108 @@
+\documentclass{amsart}
+
+\input{../preamble_general.tex}
+
+\author{Jalen Chrysos}
+\title{Hall's Theorem (with Solutions)}
+
+\begin{document}
+	\maketitle 
+	
+	Recall that a graph $G$ is \textit{bipartite} if it can be divided into two sets of vertices $V_1,V_2$ such that for every edge of $G$, one vertex is in $V_1$ and the other is in $V_2$. 
+	
+	\begin{figure}[h]
+		\includegraphics[width=6cm]{./Asymptote_Figs/Bipartite.pdf}
+	\end{figure}
+	
+	\noindent A \textit{perfect matching} of $G$ is a collection of edges in $G$ that includes every vertex exactly once.
+	
+	\begin{figure}[h]
+		\includegraphics[width=6cm]{./Asymptote_Figs/Bipartite2.pdf}
+	\end{figure}
+	%	
+	%	\noindent \underline{\textbf{Question}}: Given a bipartite graph $G$, how can we determine whether $G$ has a perfect matching?\\
+	%	
+	%	Hall's theorem answers this. Before stating the theorem, let's look at an example: \\
+	%	
+	%	\noindent \textbf{Example 1}: Does the following bipartite graph admit a perfect matching?
+	%		
+	%	\begin{figure}[h]
+		%		\includegraphics[width=6cm]{./Asymptote_Figs/Bipartite3.pdf}
+		%	\end{figure}
+	%	
+	%	\textbf{Solution}: No. Observe the following induced subgraph:
+	%		
+	%	\begin{figure}[h]
+		%		\includegraphics[width=6cm]{./Asymptote_Figs/Bipartite4.pdf}
+		%	\end{figure}
+	%	
+	%	The three vertices in the upper part of the induced subgraph can only be matched to the two vertices in the lower part, but this means that multiple edges will include the same vertex in the lower part, by Pigeonhole principle. Thus, there can be no perfect matching.\\
+	%	
+	%	From this example, we make the observation that if any subset $A\subseteq V_1$ or $A\subseteq V_2$ has $|N(A)|<|A|$ (where $N(A)$ is the set of neighbors of vertices in $A$), then there can be no perfect matching. Hall's theorem tells us that the converse is also true:\\
+	
+	\noindent \textbf{Theorem (Hall)}: A bipartite graph $G$ has a perfect matching iff for all $A\subseteq V_1$ and $A\subseteq V_2$, $|N(A)|\geq |A|$.\\
+	
+	%	In generalization,\\
+	%	
+	%	\noindent \textbf{Theorem (Tutte)}: Any graph $G$ has a perfect matching iff for all $A\subseteq G$, $G-A$ (the subgraph induced by removing $A$) has at most $|A|$ connected components with an \textit{odd} number of vertices.\\
+	
+	%	\begin{proof}
+		%		This can be done by induction on the number of vertices in each part of $G$. If each part has $1$ vertex, the statement is just saying that one edge exists, which is a perfect matching on its own.\\
+		%		
+		%		Now suppose that Hall's theorem is true for graphs whose parts have size at most $n$. Let $G$ have two parts of $n+1$ vertices each, and suppose that $|N(A)|\geq |A|$ for all $A\subseteq V_1$ and $A\subseteq V_2$. We would like to choose two vertices $v\in V_1$ and $w\in V_2$ connected by an edge such that if the edge $v\sim w$ is \textit{removed}, we can find a perfect matching among the other vertices via the inductive hypothesis. But we need to ensure that removing $v$ and $w$ does not disrupt the $|N(A)|\geq |A|$ condition, i.e. that there is no $A\subset V_1\setminus \{v\}$ such that $w\in N(A)$ and $|N(A)|=|A|$. 
+		%		
+		%		Suppose for the sake of contradiction that for some $v$, every $w\in N(v)$ had the property that for some $A_w\subseteq V_1 \setminus \{v\}$, $|N(A_w)|=|A_w|$. Then letting $A = \cup_{w\in N(v)} A_w$, we see that 
+		%		$$N(A) = \bigcup_{w\in N(v)} N(A_w) \;\;\; \textbf{not done}\;\;\;|N(A)| \leq |A|$$
+		%		but then because $N(A\cup \{v\}) = N(A)$,  $|N(A\cup \{v\})|=|A| < |A\cup \{v\}|$, contradicting the premise.
+		%		
+		%	\end{proof}\\
+	
+	%	\newpage
+	
+	\bigskip
+	
+		\noindent \textbf{Problem 1}: Show that if $G$ (not necessarily simple) is bipartite and all of its vertices have the same nonzero degree, then $G$ has a perfect matching.\\
+		
+		\textbf{Solution}: Suppose $G$ is $k$-regular, and let $A$ be a subset of one part of $G$. By $k$-regularity, there are exactly $k|A|$ edges incident to the vertices in $A$, and thus there are at least $k|A|$ edges incident to the vertices in $N(A)$. But at the same time, by $k$-regularity, there are exactly $k|N(A)|$ edges incident to $N(A)$. So we have $k|N(A)|\geq k|A|$, and thus $|N(A)|\geq |A|$. So by Hall's theorem, there must be a perfect matching. \\
+		
+		\noindent \textbf{Problem 2}: Is it true that if $G$ is bipartite with two equal parts and for some $k\geq 1$, $\deg(v)\geq k$ for all vertices $v\in G$, then $G$ contains a perfect matching?\\
+		
+		\textbf{Solution}: No. $G = K_{m,n} \cup K_{n,m}$ has this property for $m\neq n$, yet it contains no perfect matching.\\
+
+	\noindent \textbf{Problem 3}: Suppose that a standard deck of 52 cards is dealt into 13 piles of 4 cards each. Show that we can remove one card from each pile such that all the removed cards have different rank. Can we do the same with the remaining three-card piles?\\
+	
+	\textbf{Solution}: Consider the bipartite graph $G$ with two parts of 13 vertices each, with one set of vertices corresponding to \textit{ranks}, and one corresponding to \textit{piles}. Place an edge between the vertices $x$ from the top row and $y$ from the bottom row for each card of rank $x$ in pile $y$ (so there may be multiple edges between $x$ and $y$ if there are multiple cards of the same rank in the same pile). This graph is 4-regular, since every pile has 4 cards and there are 4 cards of every rank. Thus, by problem 1, this graph has a perfect matching, i.e. a set of cards that includes exactly one from each pile and exactly one of each rank, as desired. And moreover, after removing one matching, the remaining graph is 3-regular, so we can do this again, and continue until we have partitioned the cards into four disjoint matchings.\\
+	
+	\noindent \textbf{Problem 4}: Two sheets of square paper are each subdivided into $n$ regions of area 1, and laid on top of one another. Show that there is a way to stick $n$ needles through the two papers such that every region in both papers is pierced by exactly one needle. \\
+	
+	\textbf{Solution}: Define bipartite graph $G$ by taking the top vertices $x_1,\dots,x_m$ to correspond to regions in the top sheet and the bottom vertices $y_1,\dots,y_m$ to correspond to regions in the bottom sheet. Add an edge between vertex $x_i$ and $y_j$ iff the corresponding regions overlap. Then a perfect matching of this graph is exactly equal to a set of pairs of regions through whom needles can be stuck, so we need to find a perfect matching. Let $A$ be a subset of the regions in the top sheet. The total area of the regions in $A$ is $|A|$ because each has area 1, and similarly the total area of $N(A)$ is $|N(A)|$. The union of the regions of $N(A)$ must entirely cover $A$, and hence must have area at least $|A|$, so $|N(A)|\geq |A|$, and by Hall's theorem this guarantees that a perfect matching exists.\\
+	
+	\noindent \textbf{Problem 5}: Rooks are placed on half of the squares of an $8\times 8$ chessboard in such a way that every row and column is exactly half occupied by rooks. Show that among these, there are 8 rooks which do not attack each other.\\
+	
+	\textbf{Solution}: Define a bipartite graph $G$ in the following way: let the vertices in each part be labeled $r_1,\dots,r_8$ and $c_1,\dots,c_8$ respectively, and place an edge between vertices $c_i,c_j$ iff the square in the $i$th row and $j$th column contains a rook. Selecting 8 rooks which do not attack each other is equivalent to selecting a perfect matching in this graph. And the fact that each row and column has 4 rooks means that this graph is $4$-regular, hence it has a perfect matching by Problem 1.\\ 
+	
+	\noindent \textbf{Problem 6} ($\star$): In a certain puzzle, an $n\times n$ grid is filled with the numbers $1,\dots,n^2$ in some order, and you are asked to put the numbers in order. To do this, you can use two types of moves: you can permute the elements within each row without moving any element out of its row, or you can permute the elements within the columns without moving any element out of its column. In the worst case, how many moves will it take you to solve this puzzle?
+	
+	$$
+	\begin{bmatrix}
+		1 & 4 & 7 & 13\\
+		3 & 5 & 8 & 11 \\
+		2 & 10 & 14 & 16\\
+		9 & 6 & 12 & 15
+	\end{bmatrix}
+	\implies \cdots \implies 
+	\begin{bmatrix}
+		1 & 2 & 3 & 4\\
+		5 & 6 & 7 & 8 \\
+		9 & 10 & 11 & 12\\
+		13 & 14 & 15 & 16
+	\end{bmatrix}
+	$$
+	
+	\vspace{0.3cm}
+	\textbf{Solution}: Surprisingly, the answer is 3.\\
+	
+	Let the numbers which belong in row $i$ be labeled $R_i$. If one can put every number in the correct row using a column move, then using a row move will solve the puzzle. And it is possible to put every number in the correct row using a column move iff the numbers in $R_i$ are each in a different column, for each $i$ (equivalently, each column contains exactly one element from $R_i$, for each $i$). So to show that 3 moves suffice, we need to show that from any starting position, with one row move, we can arrange the numbers so that every column contains exactly one element from each $R_i$.\\
+	
+	This is almost exactly the result of problem 3: we can construct a bipartite graph $G$ with parts $x_1,\dots,x_n$ and $y_1,\dots,y_n$, such that $x_i$ and $y_j$ share an edge for each number of $R_i$ that is currently in row $j$. The graph is $n$-regular, so it has a perfect matching by Hall's theorem, and in fact (as in problem 3) it can be partitioned into $n$ disjoint perfect matchings, which exactly correspond the columns we want to form.
+\end{document}

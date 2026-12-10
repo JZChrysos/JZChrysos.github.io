@@ -268,5 +268,18 @@
 		One can attach an additional vertex $v$ in the outer face, and connect it to every vertex of the graph, forming another planar graph. This graph is 4-colorable by the 4-color theorem, and moreover $v$ must have a different color than every other vertex because it neighbors all the others. Thus, the original graph is 3-colorable.
 	\end{enumerate}
 	
+		\newpage 
+	
+	\noindent \textbf{Question 8}: Let $G$ be a random graph on $n$ vertices, and let $A$ be some fixed, finite graph.\\
+	
+	\begin{enumerate}[(a)]
+		\item Show that as $n\to\infty$, the probability of $G$ contains $A$ as a subgraph approaches 1.\\
+		
+		Let $A$ have $m$ vertices. In a given set of $m$ vertices of $G$, there is some nonzero probability $p$ that the graph induced by those vertices is exactly $A$. If $n\geq Nm$, one can divide the vertices of $G$ into $N$ pieces of $m$ vertices each, and each of these pieces has an independent probability $p$ of being $A$, so the probability that $G$ does not include $A$ as a subgraph is at most $(1-p)^N$. As $n\to \infty$ (equivalently $N\to\infty$), this probability approaches 0, so the probability of $G$ having a subgraph isomorphic to $A$ approaches 1.\vspace{200pt}
+		
+		\item Show that a random graph is almost certainly not properly $k$-colorable for any finite $k$. \\
+		
+		Applying part (a) to the graph $A=K_m$, we see that as $n\to\infty$, the probability of $G$ containing $A$ goes to 1, and hence the probability of $G$ being $(m-1)$-colorable goes to 0. This is true for all $m$, so $G$ is almost surely not finitely colorable.
+	\end{enumerate}
 	
 \end{document}
